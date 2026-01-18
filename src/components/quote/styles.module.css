@@ -1,0 +1,22 @@
+.quoteBox {
+  margin-top: 30px;
+}
+
+.text {
+  font-size: 20px;
+  margin-bottom: 15px;
+}
+
+.author {
+  text-align: right;
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.button {
+  padding: 10px 20px;
+  background: #1677ff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
